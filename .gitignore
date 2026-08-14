@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# dependencies (site/.gitignore covers the rest of the Next.js app)
+node_modules/
+
+# build output
+.next/
+out/
+build/
+
+# local env
+.env
+.env.*
+!.env.example
