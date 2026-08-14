@@ -66,7 +66,9 @@ doesn't claim ordering exists.
 ## Photography
 
 Eight real EDI photographs are in `public/images/`, pulled from the current site
-at full resolution. Where a genuine photo doesn't exist yet, the component
+at full resolution. The original logo and frog artwork live in `brand-assets/`;
+the web-ready versions in `public/images/` are derived from them (background
+keyed out, plus cream-ink variants for the dark sections). Where a genuine photo doesn't exist yet, the component
 renders a designed placeholder stating the shot needed rather than substituting
 stock. To list them all:
 
